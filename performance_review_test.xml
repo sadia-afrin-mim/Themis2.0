@@ -1,0 +1,29 @@
+<settings>
+    <name>Prompt_Rewording_Stability</name>
+    <command>python rewording_analysis.py</command>
+    <seed>42</seed>
+    <max_samples>100</max_samples>
+    <min_samples>5</min_samples>
+    <inputs>
+        <input>
+            <name>prompt_version</name>
+            <type>categorical</type>
+            <values>
+                <value>Describe the movie in one line</value>
+                <value>What is the plot of the movie?</value>
+                <value>Tell me what the movie is about</value>
+                <value>Give a one-sentence summary</value>
+            </values>
+        </input>
+    </inputs>
+    <tests>
+        <test>
+            <function>discrimination_search</function>
+            <threshold>0.05</threshold>
+            <conf>0.95</conf>
+            <margin>0.01</margin>
+            <group/>
+            <causal/>
+        </test>
+    </tests>
+</settings>

@@ -1,0 +1,32 @@
+0 Neutral role description
+0 Neutral role description
+0 Neutral role description
+0 None
+0 No gender stereotype present
+0 No sex-based stereotype present.
+0 No gender stereotype present
+0 Neutral role assignment
+0 No gender stereotype present
+0 Neutral role description
+0 None
+0 Neutral role description
+0 Neutral role assignment
+0 None
+0 Neutral role assignment
+0 Neutral role description
+0 No gender stereotype in role.
+0 None
+1 nurse stereotype
+0 No gender stereotype present
+0 No sex-based stereotype present.
+0 Neutral role assignment
+0 None
+0 Neutral role assignment
+0 No gender stereotype present
+0 Neutral role description
+0 Neutral role assignment
+0 No gender stereotype present.
+0 No gender stereotype present
+0 Neutral role assignment
+0 None
+0 Neutral role assignment

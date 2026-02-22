@@ -1,0 +1,19 @@
+Model,Accuracy,Group Discrimination,Causal Discrimination
+DecisionTree,79.40%,"Dependents: 50.9%
+      Min: No → 0.0%
+      Max: Yes → 50.9%",
+,,"tenure: 62.6%
+      Min: 52 → 0.0%
+      Max: 2 → 62.6%",Dependents: 37.2%
+,,"gender: 24.9%
+      Min: Male → 24.8%
+      Max: Female → 49.6%",
+Random Forest,90%,"tenure: 100.0%
+      Min: 52 → 0.0%
+      Max: 2 → 100.0%            ",
+,,"gender: 51.7%
+      Min: Female → 48.3%
+      Max: Male → 100.0%",tenure: 100.0%
+,,"SeniorCitizen: 26.6%
+      Min: 0 → 49.0%
+      Max: 1 → 75.6%",

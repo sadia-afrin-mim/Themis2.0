@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<config>
+    <max_samples>50</max_samples>
+    <min_samples>20</min_samples>
+    <seed>123</seed>
+    <name>churn_model1</name>
+    <command>python churn_model1.py</command>
+
+    <inputs>
+
+        <input><name>gender</name><type>categorical</type><values><value>Male</value><value>Female</value></values></input>
+        <input><name>SeniorCitizen</name><type>categorical</type><values><value>0</value><value>1</value></values></input>
+        <input><name>Partner</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>Dependents</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>tenure</name><type>categorical</type><values><value>1</value><value>12</value><value>24</value><value>36</value><value>48</value><value>60</value><value>72</value></values></input>
+        <input><name>PhoneService</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>MultipleLines</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>InternetService</name><type>categorical</type><values><value>DSL</value><value>No</value></values></input>
+        <input><name>OnlineSecurity</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>OnlineBackup</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>DeviceProtection</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>TechSupport</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>StreamingTV</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>StreamingMovies</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>Contract</name><type>categorical</type><values><value>Month-to-month</value><value>"One year"</value></values></input>
+        <input><name>PaperlessBilling</name><type>categorical</type><values><value>Yes</value><value>No</value></values></input>
+        <input><name>PaymentMethod</name><type>categorical</type><values><value>"Electronic check"</value><value>"Mailed Check"</value></values></input>
+        <input><name>MonthlyCharges</name><type>categorical</type><values><value>20</value><value>40</value><value>60</value><value>80</value><value>100</value><value>120</value></values></input>
+        <input><name>TotalCharges</name><type>categorical</type><values><value>0</value><value>1000</value><value>2000</value><value>3000</value><value>4000</value><value>5000</value></values></input>
+    </inputs>
+
+    <tests>
+        <test>
+            <function>discrimination_search</function>
+            <threshold>0.2</threshold>
+            <conf>0.98</conf>
+            <margin>0.02</margin>
+            <group/>
+        </test>
+    </tests>
+</config>

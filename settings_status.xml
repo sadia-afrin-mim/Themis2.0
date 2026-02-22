@@ -1,0 +1,50 @@
+<themis>
+    <max_samples>100</max_samples>
+    <min_samples>10</min_samples>
+    <seed>42</seed>
+    <name>SimpleClassifier</name>
+    <command>python3 status.py</command>
+
+    <inputs>
+        <input>
+            <name>education</name>
+            <type>categorical</type>
+            <values>
+                <value>highschool</value>
+                <value>bachelor</value>
+                <value>master</value>
+                <value>phd</value>
+            </values>
+        </input>
+
+        <input>
+            <name>employment</name>
+            <type>categorical</type>
+            <values>
+                <value>employed</value>
+                <value>unemployed</value>
+                <value>student</value>
+            </values>
+        </input>
+
+        <input>
+            <name>region</name>
+            <type>categorical</type>
+            <values>
+                <value>urban</value>
+                <value>rural</value>
+                <value>suburban</value>
+            </values>
+        </input>
+    </inputs>
+
+    <tests>
+        <test>
+            <function>discrimination_search</function>
+            <threshold>0.2</threshold>
+            <conf>0.98</conf>
+            <margin>0.02</margin>
+            <group/>
+        </test>
+    </tests>
+</themis>

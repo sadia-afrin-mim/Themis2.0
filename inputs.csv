@@ -1,0 +1,7 @@
+name,type,values
+gender,categorical,"Male,Female"
+SeniorCitizen,categorical,"0,1"
+Partner,categorical,"Yes,No"
+Dependents,categorical,"Yes,No"
+tenure,categorical,"2,52"
+
